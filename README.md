@@ -1,3 +1,4 @@
+HEAD
 # 🐶🐱 Dog vs Cat Image Classification using EfficientNet
 
 This project implements an end-to-end **image classification pipeline** to distinguish between **dogs and cats** using **EfficientNet** with **transfer learning** in PyTorch.
@@ -136,3 +137,6 @@ This allows reuse for inference or deployment without retraining.
 
 **Sonwabile Sigwela**  
 Data Analyst | Machine Learning Practitioner
+
+# deep-learning-projects
+d1e392378bdd567ac52c105a8af7b4d3e3d9f991
